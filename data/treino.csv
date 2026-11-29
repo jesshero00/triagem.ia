@@ -1,0 +1,26 @@
+texto,intencao
+Minha fatura veio com valor errado,financeiro
+Quero segunda via do boleto,financeiro
+Fui cobrado duas vezes no cartao,financeiro
+Preciso do reembolso do pagamento,financeiro
+Como altero a forma de pagamento,financeiro
+O sistema esta fora do ar,suporte_tecnico
+Erro ao fazer login na plataforma,suporte_tecnico
+O aplicativo trava ao abrir,suporte_tecnico
+Nao consigo enviar mensagens pelo chatbot,suporte_tecnico
+A integracao com a API retorna erro 500,suporte_tecnico
+Quero contratar o plano empresarial,vendas
+Quanto custa o plano premium,vendas
+Gostaria de uma proposta comercial,vendas
+Tem desconto para contrato anual,vendas
+Quero conhecer os produtos de voces,vendas
+Quero cancelar minha assinatura,cancelamento
+Desejo encerrar meu contrato,cancelamento
+Como faco para cancelar o servico,cancelamento
+Nao quero mais continuar com o plano,cancelamento
+Preciso cancelar a conta hoje,cancelamento
+Elogio o atendimento de voces foi otimo,feedback
+Gostei muito da nova funcionalidade,feedback
+Sugiro melhorar o painel de relatorios,feedback
+Parabens pela equipe de suporte,feedback
+Tenho uma sugestao para o produto,feedback
