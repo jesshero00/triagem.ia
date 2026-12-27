@@ -2,7 +2,7 @@
 import os
 
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 from . import db, modelo
 from .seguranca import mascarar_pii
@@ -13,6 +13,7 @@ pipe = modelo.treinar()
 
 
 class MensagemIn(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True)
     texto: str = Field(min_length=3, max_length=500)
 
 
