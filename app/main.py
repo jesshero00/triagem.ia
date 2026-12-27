@@ -26,6 +26,8 @@ def saude():
 def classificar(msg: MensagemIn):
     texto = mascarar_pii(msg.texto)
     intencao, confianca = modelo.prever(pipe, texto)
+    if confianca < 0.25:
+        intencao = "indefinido"
     id_ = db.inserir(con, texto, intencao, confianca)
     return {"id": id_, "texto": texto, "intencao": intencao,
             "confianca": round(confianca, 3)}
