@@ -45,3 +45,7 @@ def test_mascara_cpf_com_espacos():
 
 def test_celular_nao_vira_cpf():
     assert mascarar_pii("41999998888") == "[TELEFONE]"
+
+
+def test_rejeita_texto_em_branco():
+    assert client.post("/mensagens", json={"texto": "   "}).status_code == 422
