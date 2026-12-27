@@ -24,7 +24,7 @@ def test_classifica_suporte():
 
 
 def test_mascara_pii():
-    t = mascarar_pii("Meu CPF 123.456.789-09 e email ana@x.com")
+    t = mascarar_pii("Meu CPF 123.456.789-10 e email jesshero@x.com")
     assert "123.456" not in t and "ana@x.com" not in t
 
 
@@ -37,3 +37,11 @@ def test_estatisticas_e_filtro():
 
 def test_validacao():
     assert client.post("/mensagens", json={"texto": "a"}).status_code == 422
+
+
+def test_mascara_cpf_com_espacos():
+    assert mascarar_pii("123 456 789 10") == "[CPF]"
+
+
+def test_celular_nao_vira_cpf():
+    assert mascarar_pii("41999998888") == "[TELEFONE]"
